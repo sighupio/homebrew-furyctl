@@ -5,20 +5,20 @@
 class Furyctl < Formula
   desc "furyctl binary"
   homepage "https://gihub.com/sighupio/furyctl"
-  version "0.36.1"
+  version "0.36.2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/sighupio/furyctl/releases/download/v0.36.1/furyctl-darwin-amd64.tar.gz"
-      sha256 "4d760f7c42ec9b5b4e905af7d8e55aa200665b839fd7a371cb4138beecbe43ea"
+      url "https://github.com/sighupio/furyctl/releases/download/v0.36.2/furyctl-darwin-amd64.tar.gz"
+      sha256 "94ea33fb8318b274948b75554724e34bc6b43c10c4a925f470f6eb47dd58c4ea"
 
       define_method(:install) do
         bin.install 'furyctl'
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/sighupio/furyctl/releases/download/v0.36.1/furyctl-darwin-arm64.tar.gz"
-      sha256 "5a376fd1ce91ae65296f6b66cb72ccc9fd63a570f00223c70e56a0cc7a96263a"
+      url "https://github.com/sighupio/furyctl/releases/download/v0.36.2/furyctl-darwin-arm64.tar.gz"
+      sha256 "e15ddcd4254729fa2e0ce5c5e754a6e8716a23da78cafc7f172f538aa51ea245"
 
       define_method(:install) do
         bin.install 'furyctl'
@@ -28,15 +28,15 @@ class Furyctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sighupio/furyctl/releases/download/v0.36.1/furyctl-linux-amd64.tar.gz"
-      sha256 "8a1cd10749651cc636542779bddcb94672f8d2e54724fcda2b8cb7bd48ba8e86"
+      url "https://github.com/sighupio/furyctl/releases/download/v0.36.2/furyctl-linux-amd64.tar.gz"
+      sha256 "231683fc295435fd4ae15b26ebf193c35aa78f62ecef274544cc504f9800118d"
       define_method(:install) do
         bin.install 'furyctl'
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sighupio/furyctl/releases/download/v0.36.1/furyctl-linux-arm64.tar.gz"
-      sha256 "fee89ba693ddc6a5a5a09acbd895fb11342c619437d92deb33d41e640bf3d8e4"
+      url "https://github.com/sighupio/furyctl/releases/download/v0.36.2/furyctl-linux-arm64.tar.gz"
+      sha256 "13421c548bf4283082c7342adb702d123a2b67c5d9777e5aa7cd33e7a0229b73"
       define_method(:install) do
         bin.install 'furyctl'
       end
